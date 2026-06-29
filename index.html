@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A&J Travel Agency | Travesía Náutica Europa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        principal: '#051633', /* Azul marino de tu logotipo */
+                        dorado: '#D4AF37',
+                        claro: '#F8FAFC',
+                        azulclaro: '#0F7692'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .sombra-suave { box-shadow: 0 4px 20px rgba(5, 22, 51, 0.18); }
+            .borde-redondo { border-radius: 16px; }
+        }
+    </style>
+</head>
+<body class="bg-claro font-sans text-gray-800">
+
+<!-- 🚀 ENCABEZADO CON TU MARCA -->
+<header class="bg-gradient-to-r from-principal to-azulclaro text-white py-10 px-4 text-center">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-center gap-6">
+        <!-- TU LOGOTIPO -->
+        <img src="https://i.imgur.com/8ZbX7Lq.png" alt="Logo A&J Travel Agency" class="w-28 h-28 md:w-36 md:h-36 rounded-full border-2 border-dorado shadow-lg">
+        <div>
+            <h1 class="text-[clamp(1.8rem,4vw,3.2rem)] font-bold mb-2">A&J TRAVEL AGENCY</h1>
+            <p class="text-lg md:text-xl text-cyan-100 mb-4">Travesía Náutica Internacional: Panamá → Dinamarca · Noruega · Suiza · Italia → Panamá</p>
+            <div class="flex justify-center gap-6 flex-wrap">
+                <span class="bg-dorado/90 text-white px-4 py-2 rounded-full font-semibold">⏱️ 13 DÍAS / 12 NOCHES</span>
+                <span class="bg-white/20 backdrop-blur px-4 py-2 rounded-full">👥 Grupo exclusivo: 25 personas</span>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- 📋 MENÚ DE NAVEGACIÓN -->
+<nav class="sticky top-0 z-50 bg-white shadow-md py-3">
+    <div class="max-w-6xl mx-auto px-4 flex flex-wrap gap-4 justify-center text-sm font-medium">
+        <a href="#inicio" class="text-principal hover:text-dorado transition">Inicio</a>
+        <a href="#itinerario" class="text-principal hover:text-dorado transition">Itinerario</a>
+        <a href="#servicios" class="text-principal hover:text-dorado transition">Incluye</a>
+        <a href="#seguro" class="text-principal hover:text-dorado transition">Seguro</a>
+        <a href="#reserva" class="bg-principal text-white px-4 py-1 rounded-full hover:bg-dorado transition">Reservar Ahora</a>
+    </div>
+</nav>
+
+<!-- ⭐ PRESENTACIÓN CON TU IMAGEN NÁUTICA -->
+<section id="inicio" class="py-16 px-4 max-w-6xl mx-auto">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+        <div>
+            <h2 class="text-[clamp(1.5rem,3vw,2.2rem)] font-bold text-principal mb-4">Vive la magia de los mares y lagos más bellos del mundo</h2>
+            <p class="text-gray-700 text-lg leading-relaxed mb-4">Navega por fiordos eternos, canales históricos y aguas cristalinas como este recorrido en barco tradicional por el Lago de Zúrich. Todo organizado al detalle desde Panamá con A&J Travel.</p>
+            <ul class="space-y-2 mb-6">
+                <li>✅ Salidas garantizadas temporada 2026</li>
+                <li>✅ Contrato oficial y seguro incluido</li>
+                <li>✅ Atención personalizada todo el viaje</li>
+            </ul>
+            <div class="text-xl font-semibold text-principal">Precio por persona: Desde USD 2.990</div>
+        </div>
+        <!-- ✅ TU IMAGEN AGREGADA AQUÍ -->
+        <div class="overflow-hidden borde-redondo sombra-suave">
+            <img src="https://i.imgur.com/9sWgXQj.jpeg" alt="Paseo en embarcación histórica – Lago de Zúrich" class="w-full h-auto object-cover">
+            <p class="text-center text-sm text-gray-600 py-2 bg-white">🚤 Recorrido tradicional por los lagos alpinos de Suiza</p>
+        </div>
+    </div>
+</section>
+
+<!-- 🗺️ ITINERARIO DETALLADO -->
+<section id="itinerario" class="py-14 px-4 bg-white">
+    <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center text-principal mb-12">📅 Recorrido día a día</h2>
+
+        <!-- DINAMARCA -->
+        <div class="mb-12">
+            <h3 class="text-2xl font-bold text-dorado mb-4">🇩🇰 DINAMARCA – Tierra de vikingos y canales</h3>
+            <div class="space-y-4 ml-2 border-l-2 border-dorado pl-6">
+                <p><strong>Día 1:</strong> Copenhague y sus canales — Paseo por Nyhavn, La Sirenita y puerto histórico.</p>
+                <p><strong>Día 2:</strong> Ingeniería y mar — Mirador Puente Øresund, navegación entre islas y fortalezas costeras.</p>
+                <p><strong>Día 3:</strong> Castillos y leyendas — Museo de barcos vikingos y Castillo de Kronborg.</p>
+            </div>
+        </div>
+
+        <!-- NORUEGA -->
+        <div class="mb-12">
+            <h3 class="text-2xl font-bold text-dorado mb-4">🇳🇴 NORUEGA – Los fiordos más bellos</h3>
+            <div class="space-y-4 ml-2 border-l-2 border-dorado pl-6">
+                <p><strong>Día 4:</strong> Oslo y su fiordo — Barcos vikingos y navegación entre islas.</p>
+                <p><strong>Día 5:</strong> Bergen y Sognefjord — Puerto medieval Bryggen y el fiordo más largo del mundo.</p>
+                <p><strong>Día 6:</strong> Geiranger — Cascada “Las Siete Hermanas” y paisajes únicos.</p>
+                <p><strong>Día 7:</strong> Traslado y vuelo <strong>Oslo → Zúrich</strong>.</p>
+            </div>
+        </div>
+
+        <!-- SUIZA -->
+        <div class="mb-12">
+            <h3 class="text-2xl font-bold text-dorado mb-4">🇨🇭 SUIZA – Lagos cristalinos de montaña</h3>
+            <div class="space-y-4 ml-2 border-l-2 border-dorado pl-6">
+                <p><strong>Día 8:</strong> Lago de Zúrich — Paseo en embarcaciones tradicionales como la de la imagen, hasta el castillo de Rapperswil.</p>
+                <p><strong>Día 9:</strong> Lago de Ginebra — Visita al Castillo de Chillon construido sobre el agua.</p>
+            </div>
+        </div>
+
+        <!-- ITALIA -->
+        <div class="mb-12">
+            <h3 class="text-2xl font-bold text-dorado mb-4">🇮🇹 ITALIA – Encanto del Mediterráneo</h3>
+            <div class="space-y-4 ml-2 border-l-2 border-dorado pl-6">
+                <p><strong>Día 10:</strong> Venecia — Entrada navegando por el Gran Canal e islas de arte.</p>
+                <p><strong>Día 11:</strong> Puertos antiguos y lagunas naturales.</p>
+                <p><strong>Día 12:</strong> Costa Amalfitana — Navegación por acantilados y calas escondidas.</p>
+                <p><strong>Día 13:</strong> Regreso a Panamá — Salida Venecia → Madrid → Tocumen 🇵🇦.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ✅ SERVICIOS INCLUIDOS -->
+<section id="servicios" class="py-14 px-4 bg-cyan-50">
+    <div class="max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold text-center text-principal mb-8">🎯 ¿Qué incluye tu paquete?</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <ul class="space-y-2 text-lg">
+                <li>✅ Vuelos internacionales + equipaje</li>
+                <li>✅ Transporte privado exclusivo</li>
+                <li>✅ 12 noches de hotel + desayuno</li>
+                <li>✅ Paseos náuticos y entradas</li>
+            </ul>
+            <ul class="space-y-2 text-lg">
+                <li>✅ Seguro de viaje: Póliza N.º ASEG‑VIA‑EUR‑2026‑0628‑025</li>
+                <li>✅ Contrato oficial garantizado</li>
+                <li>✅ Asistencia 24 horas</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- 📩 RESERVA -->
+<section id="reserva" class="py-16 px-4 bg-gradient-to-b from-principal/10 to-claro">
+    <div class="max-w-2xl mx-auto bg-white p-8 borde-redondo sombra-suave">
+        <h2 class="text-3xl font-bold text-center text-principal mb-6">📋 Solicita tu cupo</h2>
+        <form action="#" method="POST" class="space-y-4">
+            <div class="grid md:grid-cols-2 gap-4">
+                <div><input type="text" required placeholder="Nombre completo" class="w-full px-4 py-2 border rounded-lg"></div>
+                <div><input type="tel" required placeholder="Teléfono" class="w-full px-4 py-2 border rounded-lg"></div>
+            </div>
+            <div><input type="email" required placeholder="Correo electrónico" class="w-full px-4 py-2 border rounded-lg"></div>
+            <div><textarea rows="3" placeholder="Comentarios" class="w-full px-4 py-2 border rounded-lg"></textarea></div>
+            <button type="submit" class="w-full bg-principal hover:bg-dorado text-white py-3 rounded-lg font-semibold">Enviar solicitud</button>
+        </form>
+    </div>
+</section>
+
+<!-- 🔽 PIE -->
+<footer class="bg-principal text-white/80 py-8 text-center">
+    <img src="https://i.imgur.com/8ZbX7Lq.png" alt="A&J Travel" class="w-12 h-12 mx-auto mb-2 rounded-full">
+    <p><strong>A&J Travel Agency</strong> · Ciudad de Panamá © 2026</p>
+</footer>
+
+</body>
+</html>
